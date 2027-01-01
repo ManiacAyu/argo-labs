@@ -7,4 +7,4 @@ resources:
 images:
 - name: maniacayu/vote
   newName: maniacayu/vote
-  newTag: latest
+  newTag: v1
