@@ -5,6 +5,6 @@ resources:
 - service.yaml
 - preview-service.yaml
 images:
-- name: schoolofdevops/vote
-  newName: initcron/vote
-  newTag: v9
+- name: maniacayu/vote
+  newName: maniacayu/vote
+  newTag: latest

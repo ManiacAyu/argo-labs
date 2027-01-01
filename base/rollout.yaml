@@ -23,14 +23,13 @@ spec:
         tier: front
     spec:
       containers:
-      - image: schoolofdevops/vote:v2
-        name: vote
-        imagePullPolicy: Always
-        resources: 
-          requests:
-            cpu: "50m"
-            memory: "64Mi"
-          limits: 
-            cpu: "250m"
-            memory: "128Mi"
-
+        - image: maniacayu/vote:v1
+          name: vote
+          imagePullPolicy: Always
+          resources:
+            requests:
+              cpu: "50m"
+              memory: "64Mi"
+            limits:
+              cpu: "250m"
+              memory: "128Mi"
